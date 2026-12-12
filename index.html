@@ -427,7 +427,7 @@ btn.disabled=true;btn.textContent=m.sending;msg.className='formmsg';msg.textCont
 var payload=lang==='en'
 ?{_subject:'Enquiry: apartment for rent, Bajcsy-Zsilinszky út 39.',_template:'table',_captcha:'false',_honey:f._honey.value,'Language':'EN','Name':name,'Contact':contact,'Preferred viewing date':f.date.value||'not specified','Time of day':f.time.value||'any time','Message':f.message.value.trim()||'—'}
 :{_subject:'Érdeklődés: kiadó lakás, Bajcsy-Zsilinszky út 39.',_template:'table',_captcha:'false',_honey:f._honey.value,'Nyelv':'HU','Név':name,'Elérhetőség':contact,'Tervezett megtekintés':f.date.value||'nincs megadva','Időpont':f.time.value||'bármikor','Üzenet':f.message.value.trim()||'—'};
-fetch('https://formsubmit.co/ajax/'+atob('dC5rb25lY3NueWlAZ21haWwuY29t'),{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
+fetch('https://formsubmit.co/ajax/2b0c99794d8f0d60a6e24877a602d13e',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
 .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
 .then(function(){msg.className='formmsg ok';msg.textContent=m.ok;f.reset();})
 .catch(function(){msg.className='formmsg err';msg.textContent=m.err;})
